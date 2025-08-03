@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "reference": {
+    "id": "little-sprout-landing-page",
+    "name": "Little Sprout Landing Page",
+    "description": "",
+    "type": "artifact",
+    "subtype": "code",
+    "projects": [],
+    "created": "2025-08-03T06:54:33.204Z",
+    "modified": "2025-08-03T06:54:33.204Z"
+  }
+}
